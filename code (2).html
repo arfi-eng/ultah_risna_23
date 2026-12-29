@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Selamat Ulang Tahun, Risna</title>
+  <style>
+    :root {
+      --bg-1: #16081d;
+      --bg-2: #3b0d2c;
+      --rose: #ff5c8a;
+      --gold: #ffd6e0;
+      --glass: rgba(255, 255, 255, 0.11);
+      --border: rgba(255, 255, 255, 0.24);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: #fff;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255, 92, 138, 0.35), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(255, 190, 11, 0.18), transparent 45%),
+        linear-gradient(155deg, var(--bg-1), var(--bg-2));
+      overflow: hidden;
+      cursor: pointer;
+      user-select: none;
+    }
+    .stage {
+      position: relative;
+      z-index: 2;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      border-radius: 28px;
+      padding: 26px 22px 24px;
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.48);
+      text-align: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: rgba(255, 92, 138, 0.22);
+      border: 1px solid rgba(255, 214, 224, 0.35);
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .marquee-box {
+      overflow: hidden;
+      border-radius: 16px;
+      padding: 12px 0;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 20px;
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: scrollText 18s linear infinite;
+    }
+    .marquee-track span {
+      padding-right: 48px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #ffe8ef;
+      white-space: nowrap;
+    }
+    @keyframes scrollText {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .headline {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 7vw, 42px);
+      line-height: 1.12;
+      font-weight: 800;
+      background: linear-gradient(90deg, #fff, #ff9ebb, #ffd6e0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .typewriter-wrap {
+      min-height: 108px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(0, 0, 0, 0.2);
+      margin-bottom: 18px;
+    }
+    #typewriter { font-size: clamp(16px, 4.2vw, 20px); line-height: 1.55; color: #fff6f8; }
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.05em;
+      background: var(--rose);
+      margin-left: 3px;
+      vertical-align: -2px;
+      animation: blink 0.85s steps(1) infinite;
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 11px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:active { transform: scale(0.95); }
+    .btn-love {
+      background: linear-gradient(135deg, #ff4d7d, #ff85a1);
+      color: #fff;
+      box-shadow: 0 10px 25px rgba(255, 77, 125, 0.45);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .hint { margin-top: 14px; font-size: 12.5px; color: rgba(255, 232, 239, 0.78); }
+    .heart {
+      position: fixed;
+      pointer-events: none;
+      z-index: 99;
+      transform: translate(-50%, -50%) scale(0.4);
+      animation: popFloat var(--dur, 1.35s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes popFloat {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(0.35) rotate(0deg); }
+      18% { opacity: 1; transform: translate(calc(-50% + var(--dx, 0px) * 0.2), calc(-50% - 22px)) scale(1.25) rotate(var(--rot, 12deg)); }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% - var(--dy, 170px))) scale(0.85) rotate(calc(var(--rot, 12deg) * 2)); }
+    }
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <section class="card">
+      <div class="pill">23 Tahun • Untuk Risna</div>
+      <div class="marquee-box">
+        <div class="marquee-track">
+          <span>Happy 23rd Birthday Sayangku Cintaku ❤️</span>
+          <span>Semoga Selalu Sehat, Bahagia &amp; Makin Bersinar ✨</span>
+          <span>Happy 23rd Birthday Sayangku Cintaku ❤️</span>
+          <span>Semoga Selalu Sehat, Bahagia &amp; Makin Bersinar ✨</span>
+        </div>
+      </div>
+      <h1 class="headline">Selamat Ulang Tahun, Sayangku</h1>
+      <div class="typewriter-wrap">
+        <div><span id="typewriter"></span><span class="cursor"></span></div>
+      </div>
+      <div class="actions">
+        <button class="btn-love" id="burstBtn" type="button">Kirim Hujan Love 💕</button>
+        <button class="btn-ghost" id="replayBtn" type="button">Ulangi Pesan</button>
+      </div>
+      <div class="hint">Sentuh atau tekan bagian mana saja di layar untuk memunculkan love.</div>
+    </section>
+  </main>
+  <script>
+    const messages = [
+      "Di usia ke-23 ini, terima kasih sudah jadi rumah paling hangat buat aku.",
+      "Semoga semua doa yang kamu bisikkan pelan-pelan menemukan jalannya.",
+      "Tetap jadi Risna yang lembut, kuat, dan selalu bikin hari-hariku berarti."
+    ];
+    const twEl = document.getElementById("typewriter");
+    const hearts = ["❤️", "💖", "💘", "💕", "🩷", "✨"];
+    let msgIndex = 0, charIndex = 0, typingTimer = null;
+    function typeNext() {
+      clearTimeout(typingTimer);
+      const current = messages[msgIndex];
+      if (charIndex <= current.length) {
+        twEl.textContent = current.slice(0, charIndex);
+        charIndex++;
+        typingTimer = setTimeout(typeNext, 42);
+      } else {
+        typingTimer = setTimeout(() => {
+          msgIndex = (msgIndex + 1) % messages.length;
+          charIndex = 0;
+          typeNext();
+        }, 2400);
+      }
+    }
+    function spawnHeart(x, y, size = 28) {
+      const el = document.createElement("div");
+      el.className = "heart";
+      el.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+      el.style.left = x + "px";
+      el.style.top = y + "px";
+      el.style.fontSize = size + "px";
+      el.style.setProperty("--dx", (Math.random() * 140 - 70).toFixed(0) + "px");
+      el.style.setProperty("--dy", (120 + Math.random() * 130).toFixed(0) + "px");
+      el.style.setProperty("--rot", (Math.random() * 44 - 22).toFixed(0) + "deg");
+      el.style.setProperty("--dur", (1.05 + Math.random() * 0.65).toFixed(2) + "s");
+      document.body.appendChild(el);
+      el.addEventListener("animationend", () => el.remove(), { once: true });
+    }
+    function burstHearts(x, y, count = 12) {
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          spawnHeart(x + (Math.random() * 56 - 28), y + (Math.random() * 36 - 18), 20 + Math.random() * 20);
+        }, i * 45);
+      }
+    }
+    document.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("button")) return;
+      burstHearts(e.clientX, e.clientY, 7);
+    });
+    document.getElementById("burstBtn").addEventListener("click", (e) => {
+      const rect = e.currentTarget.getBoundingClientRect();
+      burstHearts(rect.left + rect.width / 2, rect.top, 22);
+    });
+    document.getElementById("replayBtn").addEventListener("click", () => {
+      msgIndex = 0; charIndex = 0; typeNext();
+    });
+    typeNext();
+  </script>
+</body>
+</html>
